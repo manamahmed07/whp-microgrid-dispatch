@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "whp-microgrid-dispatch: least-cost dispatch of an industrial microgrid with waste-heat-to-power"
+type: software
+authors:
+  - family-names: Ahmed
+    given-names: Manam
+version: 0.1.0
+license: MIT
+abstract: >-
+  Linear-programming dispatch of an industrial site that combines a
+  waste-heat-to-power generator with solar PV, wind, a battery and a grid
+  connection, with a rule-based baseline, synthetic profile generators and a
+  scenario comparison.
+keywords:
+  - waste heat to power
+  - organic Rankine cycle
+  - microgrid
+  - economic dispatch
+  - linear programming
+  - battery storage
